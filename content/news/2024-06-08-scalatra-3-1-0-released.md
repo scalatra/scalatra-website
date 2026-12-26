@@ -30,5 +30,5 @@ You need to specify the suffix of artifacts depending on which version you use S
 
 Also, many libraries are upgraded in Scalatra 3.1.0 but there are no code level imcompatibility, so you can still refer to Scalatra 3.0 documentation and examples for Scalatra 3.1.
 
-- [Scalatra 3.0 / 3.1 Guides](https://scalatra.org/guides/3.0/) explain features of Scalatra 3.0 / 3.1 comprehensively
+- [Scalatra 3.0 / 3.1 Guides](https://scalatra.org/guides/3/) explain features of Scalatra 3.0 / 3.1 comprehensively
 - [Scalatra examples repository](https://github.com/scalatra/scalatra-website-examples) contains many examples for Scalatra 3.0  compatible with Scalatra 3.1

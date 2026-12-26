@@ -41,6 +41,6 @@ You would be able to use atomosphere and scalate in your Scalatra applications b
 
 ## Resources
 
-- [Scalatra 3.0 Guides](https://scalatra.org/guides/3.0/) explain features of Scalatra 3.0 comprehensively
+- [Scalatra 3.0 Guides](https://scalatra.org/guides/3/) explain features of Scalatra 3.0 comprehensively
 - [Here](https://github.com/scalatra/scalatra-website-examples) is a collection of Scalatra example projects that now include Scalatra 3.0
 - [Giter8 template](https://github.com/scalatra/scalatra.g8) now generates a Scalatra 3.0 project with Scala 3 and Jakarta by default
