@@ -41,6 +41,7 @@ We've documented most aspects of working with Scalatra in a series of guides cov
 - [Requests & Responses](http/requests-and-responses.html)
 - [GZip](http/gzip.html)
 - [Flash](http/flash.html)
+- [CSRF Protection](http/csrf.html)
 - [Authentication](http/authentication.html)
 - [CORS](web-services/cors.html)
 

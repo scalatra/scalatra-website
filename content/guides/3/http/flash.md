@@ -24,7 +24,7 @@ with `FlashMapSupport`. You can set the flash like this:
 ```scala
 class FooServlet extends ScalatraServlet with FlashMapSupport {
  post("/articles/create") {
-    // watch out: this creates a session!
+    // creates a session if the request has none
     flash("notice") = "article created succesfully"
     redirect("/home")
   }
@@ -63,5 +63,12 @@ next request unless explicitly kept.
 
 ### FlashMapSupport and sessions
 
-Please note: extending your `ScalatraServlet` with `FlashMapSupport` triggers
-a session, which is why it's an optional mixin.
+The flash is stored in the session. Since Scalatra 3.3.0, a request that has
+no session gets one only when it writes to the flash, so reading the flash
+and `flash.now` create no session (`flash.now` together with `keep()` does).
+Earlier versions create a session for every request.
+
+As with any session data, write the flash before the response is committed,
+that is before `redirect` or before the body is sent. A request without a
+session can't create one after that, and its entry is not kept for the next
+request.
