@@ -39,6 +39,11 @@ class Articles extends ScalatraServlet {
 
 Those four example routes, and the actions inside the route blocks, could be the basis of a simple blogging system. The examples just stub out the actions - in a real application, you'd replace the `// comments` with code to save and retrieve models, and show HTML views.
 
+`get` routes also answer HEAD requests, with the same headers and no body.
+A `head` route takes precedence for its own path; if it calls `pass()`, the
+`get` route runs. Before Scalatra 3.3.0, a single `head` route in a servlet
+made HEAD requests to all its other paths fail with 404 or 405.
+
 ### Named parameters
 
 Route patterns may include named parameters (see below for more on parameter handling):

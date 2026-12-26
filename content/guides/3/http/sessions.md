@@ -30,8 +30,10 @@ The `session` implicitly implements `scala.collection.mutable.Map` backed by
 There's also a `sessionOption` method, which returns a `session` if one already
 exists, and `None` if it doesn't. This is a good way to avoid creating a
 `session`. If you don't need a `session` in your application, e.g. if you're
-building out a stateless RESTFul API, never call the `session` method, and
-don't mix in `FlashMapSupport` (which also creates a session).
+building out a stateless RESTFul API, never call the `session` method.
+`FlashMapSupport` and `CsrfTokenSupport` create a session only when a request
+writes to the flash or reads the CSRF token (since Scalatra 3.3.0; earlier
+versions create one for every request).
 
 <span class="badge badge-warning"><i class="glyphicon glyphicon-warning-sign"></i></span>
 The default session in Scalatra is cookie-based, but the cookie is used only
